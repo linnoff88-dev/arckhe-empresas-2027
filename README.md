@@ -7,4 +7,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): o que a Anthropic
 - Assistir: https://linnoff88-dev.github.io/arckhe-empresas-2027/videos/
 - Curso do mesmo tema: https://linnoff88-dev.github.io/arckhe-empresas-2027/empresas-2027-v62/
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-empresas-2027).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-empresas-2027/).
